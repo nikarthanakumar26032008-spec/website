@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>THRIVE 2026 | SKCET</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+                THRIVE<span>2026</span>
+            </div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#events">Events</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">SKCET PRESENTS</p>
+
+            <h1>THRIVE</h1>
+
+            <h2>2026</h2>
+
+            <p class="tagline">
+                Where Creativity Meets Innovation
+            </p>
+
+            <p class="description">
+                Experience a celebration of technology,
+                creativity, talent and teamwork.
+            </p>
+
+            <button class="main-button" onclick="openRegistration()">
+                Register Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <p class="section-label">ABOUT THE EVENT</p>
+
+        <h2>What is THRIVE?</h2>
+
+        <p class="about-text">
+            THRIVE 2026 is a student-driven event that brings
+            together technology, creativity and entertainment.
+            Explore your skills, challenge yourself and create
+            unforgettable memories with your friends.
+        </p>
+
+    </section>
+
+
+    <!-- ================= EVENTS ================= -->
+
+    <section id="events" class="events-section">
+
+        <p class="section-label">EXPLORE</p>
+
+        <h2>Our Events</h2>
+
+        <div class="events-container">
+
+            <!-- Technical -->
+
+            <div class="event-card">
+
+                <div class="event-number">
+                    01
+                </div>
+
+                <h3>Technical Events</h3>
+
+                <p>
+                    Challenge your technical knowledge,
+                    coding skills and problem-solving ability.
+                </p>
+
+                <button onclick="showEvent('Technical Events')">
+                    Explore
+                </button>
+
+            </div>
+
+
+            <!-- Non Technical -->
+
+            <div class="event-card">
+
+                <div class="event-number">
+                    02
+                </div>
+
+                <h3>Non-Technical Events</h3>
+
+                <p>
+                    Fun, creative and engaging events designed
+                    to bring out your hidden talents.
+                </p>
+
+                <button onclick="showEvent('Non-Technical Events')">
+                    Explore
+                </button>
+
+            </div>
+
+
+            <!-- Workshops -->
+
+            <div class="event-card">
+
+                <div class="event-number">
+                    03
+                </div>
+
+                <h3>Workshops</h3>
+
+                <p>
+                    Learn new skills, discover new ideas
+                    and build something exciting.
+                </p>
+
+                <button onclick="showEvent('Workshops')">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= REGISTRATION ================= -->
+
+    <section id="registration" class="registration-section">
+
+        <div class="registration-box">
+
+            <p class="section-label">
+                JOIN THE EXPERIENCE
+            </p>
+
+            <h2>Register for THRIVE 2026</h2>
+
+            <p class="registration-description">
+                Fill in your details to participate in THRIVE 2026.
+            </p>
+
+
+            <form id="registrationForm">
+
+                <!-- Name -->
+
+                <div class="input-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="input-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="input-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- College -->
+
+                <div class="input-group">
+
+                    <label for="college">
+                        College
+                    </label>
+
+                    <input
+                        type="text"
+                        id="college"
+                        placeholder="Enter your college name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Event -->
+
+                <div class="input-group">
+
+                    <label for="event">
+                        Select Event
+                    </label>
+
+                    <select id="event" required>
+
+                        <option value="">
+                            Select an event
+                        </option>
+
+                        <option value="Technical Events">
+                            Technical Events
+                        </option>
+
+                        <option value="Non-Technical Events">
+                            Non-Technical Events
+                        </option>
+
+                        <option value="Workshops">
+                            Workshops
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                >
+                    Submit Registration
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact-section">
+
+        <p class="section-label">
+            GET IN TOUCH
+        </p>
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have questions about THRIVE 2026?
+        </p>
+
+        <p class="contact-email">
+            thrive@skcet.ac.in
+        </p>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            THRIVE 2026
+        </div>
+
+        <p>
+            SKCET • Creativity • Technology • Innovation
+        </p>
+
+        <p class="copyright">
+            © 2026 THRIVE. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
